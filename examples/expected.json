@@ -1,0 +1,7 @@
+{
+ "valid-order30-welch.json": 0,
+ "invalid-not-costas.json": 1,
+ "invalid-not-a-permutation.json": 2,
+ "invalid-wrong-length.json": 2,
+ "invalid-identity.json": 1
+}
